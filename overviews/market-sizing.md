@@ -11,7 +11,7 @@ Context, not a TAM model. Layers measure different things; **don't add them toge
 
 ## Comps with public numbers
 - **Layer3:** $16.6M revenue 2024, ~$20M run rate (Alea Research). See [crypto-quest-platforms](../competitors/crypto-quest-platforms.md).
-- **Galxe:** 36M users, ~1M DAU (Galxe 2025 Year in Review, self-reported).
+- **Galxe:** 36M users, ~1M DAU (Galxe 2025 Year in Review, self-reported). **Winding down:** Quest, ID and Passport are being shut down (announced 2026-11-09; campaigns end 2026-12-05, claims close 2026-12-15), so treat these as historical, not live, numbers.
 - **Pump.fun Callout Rewards:** ~$15M payout budget (Crypto Briefing).
 - **Play the Cut on referralTree:** $0 paid out, 0 settlements (product metrics reset 2026-10-19).
 
