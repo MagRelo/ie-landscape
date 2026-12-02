@@ -6,7 +6,7 @@
 | PartnerStack | Web2 affiliate SaaS | No | No | raise/acquisition (unverified) | [web2](web2-affiliate-referral-saas.md) |
 | Rewardful / FirstPromoter / ReferralCandy / Tolt | Web2 referral tools | Some 2-tier | No | n/a | [web2](web2-affiliate-referral-saas.md) |
 | Layer3 | Crypto quests | No | Yes (rewards) | $16.6M 2024 revenue (Alea) | [quests](crypto-quest-platforms.md) |
-| Galxe | Crypto quests | No | Yes (rewards) | 36M users, ~1M DAU (self-reported) | [quests](crypto-quest-platforms.md) |
+| Galxe (winding down: campaigns end 2026-12-05, claims close 2026-12-15) | Crypto quests | No | Yes (rewards) | 36M users lifetime (self-reported); Quest/ID/Passport shutting down, announced 2026-11-09 | [quests](crypto-quest-platforms.md) |
 | Fuul | On-chain referral infra | Yes (R1–R4) | Yes | $2M+ paid (site, unverified) | [infra](onchain-referral-infra.md) |
 | Orderly multilevel affiliate | On-chain referral infra (perp DEX) | Yes (≤15, differential rates) | Per-trade from builder fees | none public | [infra](onchain-referral-infra.md) |
 | ShareMint | On-chain referral infra | No | Yes | (unverified) | [infra](onchain-referral-infra.md) |
@@ -18,7 +18,7 @@
 | IETF AREF (draft-stone-aref-00) | Agent spec | Yes (any depth) | Escrow-based | draft -00 | [agent](agent-x402-attribution.md) |
 | x402 builder codes / ERC-8021 | Attribution tagging | n/a | n/a | PR #3666 merged 2026-10-06 | [agent](agent-x402-attribution.md) |
 | x402-mesh (StartupHub.ai) | Agent / x402 | No (one hop, vendor→vendor) | Atomic 2-way splitter on Base (no deployed address published) | 7 stars; npm 9 downloads/month | [agent](agent-x402-attribution.md) |
-| x402 multi-payee splits | Agent payment splits | No (flat, ≤8 extra legs) | Yes (atomic, SVM spec) | spec merged 2026-10-26 | [agent](agent-x402-attribution.md) |
+| x402 multi-payee splits | Agent payment splits | No (flat, ≤8 extra legs; EVM `split` proposal: 1 fee leg) | Yes (atomic; SVM SDK merged 2026-11-24, unreleased) | spec merged 2026-10-26; no usage numbers | [agent](agent-x402-attribution.md) |
 | RISEx Referral V2 | Recent signal (perp DEX) | No (direct only; 4–15% by 30-day referred volume) | Weekly claim to platform balance | none public (live 2026-11-12) | [signals](recent-signals.md) |
 | Binance Sub-Affiliate | Recent signal (CEX) | Yes (≤7 levels, ≤50 per team, differential rates) | No (Binance pays directly) | none public (launched 2026-11-09) | [signals](recent-signals.md) |
 | edgeX referral upgrade | Recent signal | No (3 rate tiers) | Daily claim | n/a | [signals](recent-signals.md) |
