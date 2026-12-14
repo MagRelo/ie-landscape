@@ -2,7 +2,7 @@
 
 | Name | Segment | Multilevel? | On-chain payout? | Public traction | File |
 |---|---|---|---|---|---|
-| Impact.com | Web2 affiliate SaaS | No | No | n/a | [web2](web2-affiliate-referral-saas.md) |
+| Impact.com | Web2 affiliate SaaS | No | No | FY to Jan 2027 guidance: >$345M ARR, ~$150B partner-referred GMV, >$6.5B partner payouts (press release, 2026-12-09) | [web2](web2-affiliate-referral-saas.md) |
 | PartnerStack | Web2 affiliate SaaS | No | No | raise/acquisition (unverified) | [web2](web2-affiliate-referral-saas.md) |
 | Rewardful / FirstPromoter / ReferralCandy / Tolt | Web2 referral tools | Some 2-tier | No | n/a | [web2](web2-affiliate-referral-saas.md) |
 | Layer3 | Crypto quests | No | Yes (rewards) | $16.6M 2024 revenue (Alea) | [quests](crypto-quest-platforms.md) |
@@ -19,6 +19,8 @@
 | x402 builder codes / ERC-8021 | Attribution tagging | n/a | n/a | PR #3666 merged 2026-10-06 | [agent](agent-x402-attribution.md) |
 | x402-mesh (StartupHub.ai) | Agent / x402 | No (one hop, vendor→vendor) | Atomic 2-way splitter on Base (no deployed address published) | 7 stars; npm 9 downloads/month | [agent](agent-x402-attribution.md) |
 | x402 multi-payee splits | Agent payment splits | No (flat, ≤8 extra legs; EVM `split` proposal: 1 fee leg) | Yes (atomic; SVM SDK merged 2026-11-24, unreleased) | spec merged 2026-10-26; no usage numbers | [agent](agent-x402-attribution.md) |
+| x402 `clearing` scheme | Agent payment rail (off-chain netting, Base) | No (seller + operator fee only) | Netted closes only; no per-payment tx | spec + TS merged 2026-12-12; package unreleased | [agent](agent-x402-attribution.md) |
+| Omnibook affiliate pilot | Recent signal (agent-native options exchange) | Yes (3: 30/10/5 at top tier; rate set by referrer's own 30-day volume) | No (reviewed daily credit to in-app balance) | none verified (self-reported 31K+ signups; live since 2026-12-09) | [signals](recent-signals.md) |
 | RISEx Referral V2 | Recent signal (perp DEX) | No (direct only; 4–15% by 30-day referred volume) | Weekly claim to platform balance | none public (live 2026-11-12) | [signals](recent-signals.md) |
 | Binance Sub-Affiliate | Recent signal (CEX) | Yes (≤7 levels, ≤50 per team, differential rates) | No (Binance pays directly) | none public (launched 2026-11-09) | [signals](recent-signals.md) |
 | edgeX referral upgrade | Recent signal | No (3 rate tiers) | Daily claim | n/a | [signals](recent-signals.md) |
