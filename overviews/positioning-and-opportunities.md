@@ -12,6 +12,7 @@
 | Fuul | Multilevel affiliate SaaS, platform-run attribution | Compete on verifiability and open math; learn from their cross-project codes |
 | Layer3 / Galxe | Quests and distribution | Integrate with Layer3: its verified actions can trigger `rewardRoots`. Galxe is shutting down its quest products (announced 2026-11-09; claims close 2026-12-15), so drop it as an integration target |
 | Orderly multilevel affiliate | 15-level top-down differential commissions for perp DEXs | Contrast: protocol-fixed bottom-up split (position doesn't decide your share) vs upline-set rates that can squeeze referees |
+| Omnibook affiliate pilot | Three-level (30/10/5) maker-fee share on an agent-native exchange; referrer's rate unlocked by its own trading | Closest live shape to ours: cite as evidence that capped, fee-funded, decaying multilevel works in agent markets. Contrast: their credit is off-chain, reviewed by the operator and unpublished; ours is a verifiable split. Borrow "rate depends on your own real activity" as a Sybil brake |
 | Split402 / AREF / x402 builder codes | Agent attribution plumbing | Be the multilevel payout + health layer that consumes their attribution evidence |
 | Pump.fun / SayGM / Xyper | Live incentive programs | Contrast: public rule vs. secret metric; multilevel vs. pro-rata single level; revenue-funded vs. recruit-a-team |
 | Deferral / ThunderCore | Research / library contracts | Cite; we're the production-shaped, multi-tenant version |
